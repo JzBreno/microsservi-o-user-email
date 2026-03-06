@@ -4,7 +4,7 @@ INSERT INTO tb_email (
     email_from,
     email_to,
     email_subject,
-    text, -- Mudei de 'body' para 'text' para casar com o seu CREATE TABLE
+    body, -- Aqui deve ser 'body' agora
     send_date_email,
     status_email
 ) VALUES (
